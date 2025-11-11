@@ -1,0 +1,13 @@
+f = ['apple','banana','mango']
+print(f)
+f.append("chikku")
+print(f)
+print(len(f))
+f.insert(1,"cherry")
+print(f)
+f.remove('mango')
+print(f)
+f.pop(2)
+print(f)
+f.pop()
+print(f)

@@ -1,0 +1,27 @@
+p {
+      color: rgba(239, 95, 55, 0.353);
+      font-size: 50px;
+      font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    }
+h1{
+        color:rgb(226, 215, 231);
+    }
+body{
+    background-color:rgb(200, 177, 209) ;
+    height: 100vh;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.container{
+    color: white;
+    background-color: rgb(85,84,84);
+    border-radius: 30px;
+    width: 70%;
+}
+img{
+    width: 400px;
+    height: 400px;
+    align-items: center;
+    border-radius: 50%;
+}
